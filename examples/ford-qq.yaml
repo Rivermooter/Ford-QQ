@@ -1,0 +1,7 @@
+ford:
+  url: ws://127.0.0.1:8765/v1/adapter
+  token_env: QQ_ADAPTER_TOKEN
+account: main
+qq:
+  app_id_env: QQ_APP_ID
+  app_secret_env: QQ_APP_SECRET
